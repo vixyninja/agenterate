@@ -1,0 +1,23 @@
+# Documentation
+
+**Scope:** documents, decision records and durable project knowledge.
+
+## Required
+
+- Document what the repository cannot show: purpose, constraints, trade-offs, contracts and operations.
+- Keep each fact in one place and link to it.
+- Run every command and example before documenting it.
+- Write a decision record for a significant, long-lived choice. Use the next number in `docs/architecture/decisions/`, with context, decision and consequences.
+- Put short, stable facts that most tasks need in the Project section of `AGENTS.md`. Create `.agents/context/<topic>.md` only for durable knowledge too long for it, and add a routing row.
+- Change a rule in its one file. Turn it into an automated check when a tool can decide it.
+
+## Prohibited
+
+- Placeholder, generated or speculative documents.
+- Task reports, transcripts, progress logs and debugging diaries in the repository.
+- Personal data, credentials and machine-specific paths.
+- Copies of source code, file listings or third-party documentation.
+
+## Verification
+
+- Check that links, paths and commands still resolve. Check that `AGENTS.md` stays under 120 lines.
