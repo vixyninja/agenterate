@@ -23,7 +23,8 @@ Not specialized yet. Run the `initialize-project` skill to replace this section 
 3. Load only the rows below that match the task.
 4. Follow the closest existing pattern in the project.
 5. Run the narrowest relevant check while working, and every applicable check at the end. Keep output short.
-6. Read the final diff and delete what the task did not need.
+6. When a manual step or a correction comes up a second time, turn it into a script, check or test that others can rerun.
+7. Read the final diff and delete what the task did not need.
 
 Plan in writing only when a change spans several components or carries real risk. Then list acceptance criteria and split the work into parts that can each be verified.
 

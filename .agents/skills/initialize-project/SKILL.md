@@ -28,7 +28,7 @@ Look for manifests, lockfiles, build and runtime version files, CI, tests, exist
 2. Rewrite the Project section of `AGENTS.md`: purpose, stack, commands, short map and invariants. State an invariant only if code, tests, documents or the user support it, and omit what is unknown. Run each check before listing it. Do not run a command that rewrites existing files; confirm that it exists instead.
 3. Use the tools the project already has. In an existing project, propose a missing formatter, linter, type checker or test runner instead of adding it. In a new project, add what the ecosystem treats as standard. Never add a second tool for the same job.
 4. Add a technology rule in `.agents/rules/` only for a recurring decision that no tool enforces, with a routing row.
-5. Enable every language-aware rule for the comment policy that the linter in use has, including those for TODO markers and commented-out code. Report partial coverage as partial.
+5. Enable every language-aware rule for the comment policy that the linter in use has, including those for TODO markers and commented-out code. Report partial coverage as partial. For other rules that a tool in use can enforce, follow the `documentation` rule on replacing text with checks.
 6. Extend `.gitignore` for the stack. Configure CI only when the provider is known and there is a real check to run.
 7. Clean up only files that came from the template:
    - Replace the template's `README.md`, titled "Agent-first project foundation", with one for the project. Leave a README that the project already had, and correct only what is wrong.

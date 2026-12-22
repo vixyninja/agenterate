@@ -9,7 +9,8 @@
 - Run every command and example before documenting it.
 - Write a decision record for a significant, long-lived choice. Use the next number in `docs/architecture/decisions/`, with context, decision and consequences.
 - Put short, stable facts that most tasks need in the Project section of `AGENTS.md`. Create `.agents/context/<topic>.md` only for durable knowledge too long for it, and add a routing row.
-- Change a rule in its one file. Turn it into an automated check when a tool can decide it.
+- Change a rule in its one file.
+- Replace a rule with a type, lint rule or test when a tool can decide it. Make the failure message name the correct alternative. Delete the sentence once the check is shown to fail on a real violation.
 
 ## Prohibited
 
