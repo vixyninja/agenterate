@@ -5,6 +5,7 @@
 ## Required
 
 - Name things with domain vocabulary: verbs for operations, nouns for entities, predicates for booleans.
+- Use one name for each domain concept across code, tests and documents.
 - Keep one responsibility per function. Return early instead of nesting.
 - Make inputs, outputs and side effects explicit. Keep domain calculations free of side effects.
 - Name a constant when its value carries meaning.

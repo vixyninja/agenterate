@@ -14,8 +14,9 @@ description: Review a diff, branch or pull request for defects, broken project r
 1. Read the stated intent, then the whole diff.
 2. Read enough surrounding code to judge each change, including callers of changed contracts.
 3. Look for, in this order: wrong results, data loss, security and privacy, broken callers, missing tests, unnecessary code.
-4. Try to disprove each finding. Drop it if you cannot name an input or state that fails.
-5. Skip whatever automated checks already enforce.
+4. Inspect every test that was deleted, disabled or loosened. Report it unless the intended behavior changed.
+5. Try to disprove each finding. Drop it if you cannot name an input or state that fails.
+6. Skip whatever automated checks already enforce.
 
 ## Report
 

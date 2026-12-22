@@ -8,6 +8,7 @@
 - Choose the core data structures and their invariants before writing logic.
 - Keep related behavior together, with one clear owner for each responsibility and piece of state.
 - Let dependencies point one way: toward domain logic, away from input, output and frameworks.
+- Prefer modules with a small interface that hides substantial behavior over many thin ones.
 - Expose a small public surface, and use other modules only through theirs.
 - Make side effects, resource lifetimes and error propagation visible at the boundary where they occur.
 - Make operations that can be retried or interrupted converge on the same end state.
