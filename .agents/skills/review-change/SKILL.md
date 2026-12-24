@@ -5,7 +5,7 @@ description: Review a diff, branch or pull request for defects, broken project r
 
 # Review a change
 
-**Inputs:** the change to review. Default to uncommitted changes, then to the branch compared with its base.
+**Inputs:** the change to review. Default to the whole branch compared with its base, including uncommitted changes.
 
 **Rules:** those the routing table in `AGENTS.md` lists for the changed areas.
 

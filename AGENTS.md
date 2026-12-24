@@ -13,6 +13,7 @@ Not specialized yet. Run the `initialize-project` skill to replace this section 
 - Never weaken, narrow or skip a check to make it pass. Fix the cause or report it.
 - Never commit secrets, print their values or send private project data to an outside service.
 - Do not commit, push, publish, deploy or run destructive Git commands unless asked.
+- Before a requested cleanup deletes uncommitted or untracked work, or ignored files that cannot be regenerated, list those files and wait for a yes.
 - Keep each commit to one logical change and follow the existing message style. Use Conventional Commits if there is none. Add no AI attribution.
 - Write code, identifiers and repository documents in English unless the project does otherwise. Talk to the user in their language.
 

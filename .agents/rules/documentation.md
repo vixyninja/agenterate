@@ -11,6 +11,7 @@
 - Put short, stable facts that most tasks need in the Project section of `AGENTS.md`. Create `.agents/context/<topic>.md` only for durable knowledge too long for it, and add a routing row.
 - Change a rule in its one file.
 - Replace a rule with a type, lint rule or test when a tool can decide it. Make the failure message name the correct alternative. Delete the sentence once the check is shown to fail on a real violation.
+- Before keeping a substantial new rule or skill, run one real task with and without it. Keep it only if the result improves.
 
 ## Prohibited
 
