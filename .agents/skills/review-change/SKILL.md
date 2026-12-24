@@ -7,8 +7,6 @@ description: Review a diff, branch or pull request for defects, broken project r
 
 **Inputs:** the change to review. Default to the whole branch compared with its base, including uncommitted changes.
 
-**Rules:** those the routing table in `AGENTS.md` lists for the changed areas.
-
 ## Steps
 
 1. Read the stated intent, then the whole diff.

@@ -7,8 +7,6 @@ description: Restructure existing code without changing observable behavior. Use
 
 **Inputs:** the code in question and the problem its structure causes.
 
-**Rules:** `architecture`, `code-style`, `anti-slop`.
-
 ## Steps
 
 1. Name the concrete problem. If there is none, say so and stop.
@@ -19,11 +17,7 @@ description: Restructure existing code without changing observable behavior. Use
 
 Report bugs you find; do not fix them in the same change.
 
-## Verification
-
-- Every applicable project check, with existing test expectations unchanged.
-
 ## Done when
 
-- The named problem is gone and behavior is unchanged.
+- The named problem is gone, and behavior and existing test expectations are unchanged.
 - The result is simpler to read, not only different.

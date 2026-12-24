@@ -7,8 +7,6 @@ description: Diagnose and fix incorrect behavior, a crash, a regression or a fai
 
 **Inputs:** expected behavior, actual behavior, and steps or data that show the difference.
 
-**Rules:** `testing`, `code-style`, plus those of the affected area.
-
 ## Steps
 
 1. Reproduce the failure. If you cannot, report what you tried and what information is missing.
@@ -19,11 +17,6 @@ description: Diagnose and fix incorrect behavior, a crash, a regression or a fai
 6. Search for the same mistake elsewhere. Fix it if it is the same defect; otherwise report it.
 
 Do not add a guard at the symptom, a retry or a wider type to hide the cause.
-
-## Verification
-
-- The new test fails before the fix and passes after it.
-- Every applicable project check.
 
 ## Done when
 

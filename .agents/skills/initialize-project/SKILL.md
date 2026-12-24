@@ -7,7 +7,7 @@ description: Set up or adopt this agent foundation in a repository by detecting 
 
 **Inputs:** the repository. Use what the user said about purpose and stack; do not invent the rest.
 
-**Limits:** change configuration, instructions and documents only. Leave application code, product content and global settings alone. Do not commit.
+**Limits:** change configuration, instructions and documents only. Leave application code, product content and global settings alone.
 
 ## 1. Detect
 

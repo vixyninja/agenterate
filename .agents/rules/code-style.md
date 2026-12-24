@@ -11,16 +11,18 @@
 - Name a constant when its value carries meaning.
 - Prefer simple data and immutable values. Make invalid states impossible to represent where the language allows it cheaply.
 - Handle an error where something useful can be done, keep its context, and release resources on every path.
+- Reuse what the project, the standard library or the platform already provides.
 - Preserve non-obvious reasoning in a test name, a decision record or a commit message.
 
 ## Prohibited
 
 - Comments of any kind, including TODO, section separators, file headers and commented-out code.
-- Names without context, such as `data`, `temp` or `manager`.
 - Boolean parameters that switch between behaviors.
-- Hidden dependencies and shared mutable state.
 - Empty error handlers, rethrowing without added information, and invented fallback values.
-- Wrappers that only forward their arguments.
+- Wrappers, interfaces, factories, services or configuration with one trivial use.
+- Checks for states that types or callers already rule out.
+- Placeholder results, invented metrics and hardcoded success.
+- Leftover debug output and temporary files.
 
 ## Exceptions
 

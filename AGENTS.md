@@ -36,16 +36,16 @@ Rules are in `.agents/rules/<name>.md`, skills in `.agents/skills/<name>/SKILL.m
 | Task                                         | Skill                | Rules                     |
 | -------------------------------------------- | -------------------- | ------------------------- |
 | Set up this foundation, or adopt it          | `initialize-project` |                           |
-| Write or change any code                     |                      | `code-style`, `anti-slop` |
+| Write or change any code                     |                      | `code-style`              |
 | Add or extend behavior                       | `implement-feature`  | `architecture`, `testing` |
 | Fix a bug                                    | `fix-bug`            | `testing`                 |
 | Restructure without behavior change          | `refactor`           | `architecture`            |
 | Review a change                              | `review-change`      | those matching the change |
-| Improve speed, size, memory or cost          | `optimize`           | `performance`             |
-| Add, upgrade or audit dependencies           | `audit-dependencies` | `dependencies`            |
+| Improve speed, size, memory or cost          | `optimize`           |                           |
+| Add, upgrade or audit dependencies           | `audit-dependencies` |                           |
 | Handle untrusted input, secrets or user data |                      | `security`                |
 | Write or change documents                    |                      | `documentation`           |
-| Prepare a release                            | `release-check`      |                           |
+| Prepare a release                            | `release-check`      | `security`                |
 
 ## Definition of done
 

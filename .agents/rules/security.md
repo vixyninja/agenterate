@@ -14,7 +14,7 @@
 
 ## Prohibited
 
-- Secrets in code, history, logs, examples or command output.
+- Secrets in logs, examples or error messages.
 - Executing or evaluating strings built from input.
 - Production credentials or personal data in development and tests.
 - Disabling a security check without a recorded reason.

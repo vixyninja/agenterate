@@ -7,8 +7,6 @@ description: Check whether a version is ready to release, covering artifacts, co
 
 **Inputs:** the version or commit, the target, and the previous release.
 
-**Rules:** `security`, `dependencies`.
-
 ## Steps
 
 1. List the changes since the previous release. Mark those that alter public contracts, stored data, configuration or requirements.
@@ -22,4 +20,3 @@ description: Check whether a version is ready to release, covering artifacts, co
 ## Done when
 
 - The report gives a recommendation, the evidence for each step, and unresolved risks.
-- Publishing is left to the user, unless they authorized it.
